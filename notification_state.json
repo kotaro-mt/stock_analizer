@@ -47,6 +47,10 @@
     "8267.T": {
       "last_cross": "dc",
       "cross_date": "2026-10-23"
+    },
+    "2726.T": {
+      "last_cross": "dc",
+      "cross_date": "2026-12-11"
     }
   },
   "daily_macd_cross": {
