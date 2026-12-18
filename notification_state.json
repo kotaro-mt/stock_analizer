@@ -55,8 +55,8 @@
   },
   "daily_macd_cross": {
     "^VIX": {
-      "last_cross": "gc",
-      "cross_date": "2026-12-15"
+      "last_cross": "dc",
+      "cross_date": "2026-12-17"
     }
   },
   "price_alert": {
